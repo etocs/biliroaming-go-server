@@ -4,3 +4,10 @@ response_sample
 *.sh
 
 *.fasthttp.gz
+
+# Private deployment settings; config.example.yml stays tracked.
+/config.yml
+/config.yml.bak
+/config.yml~
+/config.yaml.bak
+/config.yaml~
